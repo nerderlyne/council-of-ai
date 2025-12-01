@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pure black background circle -->
+  <circle cx="256" cy="256" r="256" fill="#000000"/>
+
+  <!-- Emoji centered -->
+  <text x="256" y="300.032" font-size="179.2" text-anchor="middle" dominant-baseline="middle">🤖</text>
+
+  <!-- Decorative stars (5 council members in pentagon) -->
+  <circle cx="256" cy="104.96000000000001" r="5.0176" fill="white" opacity="0.8"/>
+  <circle cx="399.64757622122" cy="209.32607316960795" r="5.0176" fill="white" opacity="0.8"/>
+  <circle cx="344.7790845062551" cy="378.19392683039206" r="5.0176" fill="white" opacity="0.8"/>
+  <circle cx="167.22091549374488" cy="378.19392683039206" r="5.0176" fill="white" opacity="0.8"/>
+  <circle cx="112.35242377878001" cy="209.32607316960798" r="5.0176" fill="white" opacity="0.8"/>
+</svg>

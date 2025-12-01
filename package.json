@@ -1,0 +1,32 @@
+{
+  "name": "council-dao",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "generate-wallet": "tsx scripts/generate-wallet.ts",
+    "generate-svg-logo": "tsx scripts/generate-svg-logo.ts",
+    "generate-metadata": "tsx scripts/generate-metadata.ts",
+    "create-dao": "tsx scripts/create-dao.ts",
+    "create-proposal": "tsx scripts/create-proposal.ts",
+    "send-eth-sepolia": "tsx scripts/send-eth-sepolia.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "viem": "^2.40.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

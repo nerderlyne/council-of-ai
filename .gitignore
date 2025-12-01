@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+scripts/
+
+# Generated metadata files
+metadata.json
+metadata-uri.txt
+
+# Assets (images are user-specific, don't commit)
+# Note: dao-logo.svg is committed as a default template
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.gif
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
